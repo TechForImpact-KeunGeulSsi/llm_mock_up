@@ -1,0 +1,31 @@
+{
+	"nodes":[
+		{"id":"c1a4e87b9f1203ad","type":"group","x":-80,"y":-80,"width":2020,"height":820,"label":"핵심 학습 루프","color":"4"},
+		{"id":"b27d5e8a3c9140ff","type":"group","x":-80,"y":840,"width":2020,"height":720,"label":"설계 문서와 확장","color":"2"},
+		{"id":"fa10b8c2d34e5671","type":"file","x":20,"y":20,"width":360,"height":280,"file":"교육 인터렉션 1/교육 인터렉션 1.md"},
+		{"id":"0ae4c7d12bf38569","type":"file","x":440,"y":20,"width":340,"height":280,"file":"교육 인터렉션 1/01 MVP 구조.md"},
+		{"id":"9c5fe1a8b2734d60","type":"file","x":840,"y":20,"width":320,"height":260,"file":"교육 인터렉션 1/02 Theme - 주제 선택.md"},
+		{"id":"d7b314e85c9f021a","type":"file","x":1220,"y":20,"width":320,"height":260,"file":"교육 인터렉션 1/03 Theme - 개념 이해와 내 말 설명.md"},
+		{"id":"e26ab7184f35dc09","type":"file","x":1600,"y":20,"width":320,"height":260,"file":"교육 인터렉션 1/04 Theme - 구조화된 슬라이드 생성.md"},
+		{"id":"4be3a97c0d214ef6","type":"file","x":1220,"y":360,"width":320,"height":260,"file":"교육 인터렉션 1/05 Theme - 발표 리허설.md"},
+		{"id":"5d6e7f8091ab23cd","type":"file","x":1600,"y":360,"width":320,"height":260,"file":"교육 인터렉션 1/06 Theme - 피드백과 리플렉션.md"},
+		{"id":"82c4e6f809ab1d35","type":"text","x":820,"y":360,"width":340,"height":220,"color":"3","text":"# 핵심 문장\n\nAI는 발표를 대신 만드는 도구가 아니라,\n학생이 자기 설명을 더 잘 만들도록 돕는 도구여야 한다."},
+		{"id":"ab17c4de9082f365","type":"file","x":20,"y":940,"width":320,"height":240,"file":"교육 인터렉션 1/07 프롬프트 설계.md"},
+		{"id":"bc28d5ef0193a476","type":"file","x":400,"y":940,"width":320,"height":240,"file":"교육 인터렉션 1/08 데이터 구조.md"},
+		{"id":"cd39e6f102a4b587","type":"file","x":780,"y":940,"width":320,"height":240,"file":"교육 인터렉션 1/09 학습 원칙과 가드레일.md"},
+		{"id":"de4af70113b5c698","type":"file","x":1160,"y":940,"width":320,"height":240,"file":"교육 인터렉션 1/10 확장 아이디어.md"},
+		{"id":"ef5b081224c6d7a9","type":"text","x":1540,"y":940,"width":340,"height":240,"color":"5","text":"# 운영 메모\n\n- 학생 초안은 원문 그대로 저장\n- 리허설 질문 유형 태깅\n- 피드백은 다음 행동으로 연결\n- 바로 생성 대신 설명 루프 유지"}
+	],
+	"edges":[
+		{"id":"101aa4be56c78d90","fromNode":"fa10b8c2d34e5671","fromSide":"right","toNode":"0ae4c7d12bf38569","toSide":"left","toEnd":"arrow","label":"구조 안내"},
+		{"id":"202bb5cf67d89ea1","fromNode":"0ae4c7d12bf38569","fromSide":"right","toNode":"9c5fe1a8b2734d60","toSide":"left","toEnd":"arrow","label":"1단계"},
+		{"id":"303cc6d078ea9fb2","fromNode":"9c5fe1a8b2734d60","fromSide":"right","toNode":"d7b314e85c9f021a","toSide":"left","toEnd":"arrow","label":"2단계"},
+		{"id":"404dd7e189fb0ac3","fromNode":"d7b314e85c9f021a","fromSide":"right","toNode":"e26ab7184f35dc09","toSide":"left","toEnd":"arrow","label":"3단계"},
+		{"id":"505ee8f29a0b1bd4","fromNode":"e26ab7184f35dc09","fromSide":"bottom","toNode":"4be3a97c0d214ef6","toSide":"top","toEnd":"arrow","label":"리허설로 이동"},
+		{"id":"606ff903ab1c2ce5","fromNode":"4be3a97c0d214ef6","fromSide":"right","toNode":"5d6e7f8091ab23cd","toSide":"left","toEnd":"arrow","label":"피드백"},
+		{"id":"7070aa14bc2d3df6","fromNode":"0ae4c7d12bf38569","fromSide":"bottom","toNode":"ab17c4de9082f365","toSide":"top","toEnd":"arrow","label":"프롬프트"},
+		{"id":"8181bb25cd3e4e07","fromNode":"4be3a97c0d214ef6","fromSide":"bottom","toNode":"bc28d5ef0193a476","toSide":"top","toEnd":"arrow","label":"로그 구조"},
+		{"id":"9292cc36de4f5f18","fromNode":"82c4e6f809ab1d35","fromSide":"bottom","toNode":"cd39e6f102a4b587","toSide":"top","toEnd":"arrow","label":"설계 원칙"},
+		{"id":"a3a3dd47ef506029","fromNode":"5d6e7f8091ab23cd","fromSide":"bottom","toNode":"de4af70113b5c698","toSide":"top","toEnd":"arrow","label":"확장"}
+	]
+}

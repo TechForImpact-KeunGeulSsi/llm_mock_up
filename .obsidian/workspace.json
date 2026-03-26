@@ -1,0 +1,223 @@
+{
+  "main": {
+    "id": "06d5eba4dcf33b43",
+    "type": "split",
+    "children": [
+      {
+        "id": "353c88109bd4b1d3",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "b49ab6a3a8775f76",
+            "type": "leaf",
+            "state": {
+              "type": "canvas",
+              "state": {
+                "file": "교육 인터렉션 1/교육 인터렉션 1.canvas",
+                "viewState": {
+                  "x": 654.6378451377851,
+                  "y": 605.054615812411,
+                  "zoom": -1.4300959002971645
+                }
+              },
+              "icon": "lucide-layout-dashboard",
+              "title": "교육 인터렉션 1"
+            }
+          }
+        ]
+      }
+    ],
+    "direction": "vertical"
+  },
+  "left": {
+    "id": "0bb79bcdac27f71e",
+    "type": "split",
+    "children": [
+      {
+        "id": "15da7c9009da9abd",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "3592f62ba68b7875",
+            "type": "leaf",
+            "state": {
+              "type": "file-explorer",
+              "state": {
+                "sortOrder": "alphabetical",
+                "autoReveal": false
+              },
+              "icon": "lucide-folder-closed",
+              "title": "파일 탐색기"
+            }
+          },
+          {
+            "id": "bdba804871fc73ad",
+            "type": "leaf",
+            "state": {
+              "type": "search",
+              "state": {
+                "query": "",
+                "matchingCase": false,
+                "explainSearch": false,
+                "collapseAll": false,
+                "extraContext": false,
+                "sortOrder": "alphabetical"
+              },
+              "icon": "lucide-search",
+              "title": "검색"
+            }
+          },
+          {
+            "id": "520fe959dafd7b75",
+            "type": "leaf",
+            "state": {
+              "type": "bookmarks",
+              "state": {},
+              "icon": "lucide-bookmark",
+              "title": "북마크"
+            }
+          }
+        ]
+      }
+    ],
+    "direction": "horizontal",
+    "width": 300
+  },
+  "right": {
+    "id": "b5bf5521e212d2fa",
+    "type": "split",
+    "children": [
+      {
+        "id": "aa45c56d343aad86",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "6817ad463bf86585",
+            "type": "leaf",
+            "state": {
+              "type": "backlink",
+              "state": {
+                "file": "교육 인터렉션 1/교육 인터렉션 1.canvas",
+                "collapseAll": false,
+                "extraContext": false,
+                "sortOrder": "alphabetical",
+                "showSearch": false,
+                "searchQuery": "",
+                "backlinkCollapsed": false,
+                "unlinkedCollapsed": true
+              },
+              "icon": "links-coming-in",
+              "title": "교육 인터렉션 1 의 백링크"
+            }
+          },
+          {
+            "id": "e05e5a83b7f54b2c",
+            "type": "leaf",
+            "state": {
+              "type": "outgoing-link",
+              "state": {
+                "file": "교육 인터렉션 1/교육 인터렉션 1.canvas",
+                "linksCollapsed": false,
+                "unlinkedCollapsed": true
+              },
+              "icon": "links-going-out",
+              "title": "교육 인터렉션 1 의 나가는 링크"
+            }
+          },
+          {
+            "id": "37b28056630307f3",
+            "type": "leaf",
+            "state": {
+              "type": "tag",
+              "state": {
+                "sortOrder": "frequency",
+                "useHierarchy": true,
+                "showSearch": false,
+                "searchQuery": ""
+              },
+              "icon": "lucide-tags",
+              "title": "태그"
+            }
+          },
+          {
+            "id": "98740948176e4163",
+            "type": "leaf",
+            "state": {
+              "type": "all-properties",
+              "state": {
+                "sortOrder": "frequency",
+                "showSearch": false,
+                "searchQuery": ""
+              },
+              "icon": "lucide-archive",
+              "title": "모든 속성"
+            }
+          },
+          {
+            "id": "92ad8a58d78212ac",
+            "type": "leaf",
+            "state": {
+              "type": "outline",
+              "state": {
+                "file": "교육 인터렉션 1/교육 인터렉션 1.canvas",
+                "followCursor": false,
+                "showSearch": false,
+                "searchQuery": ""
+              },
+              "icon": "lucide-list",
+              "title": "교육 인터렉션 1 의 개요"
+            }
+          }
+        ]
+      }
+    ],
+    "direction": "horizontal",
+    "width": 300,
+    "collapsed": true
+  },
+  "left-ribbon": {
+    "hiddenItems": {
+      "switcher:빠른 전환기 열기": false,
+      "graph:그래프 뷰 열기": false,
+      "canvas:새 캔버스 만들기": false,
+      "daily-notes:오늘의 일일 노트 열기": false,
+      "templates:템플릿 삽입": false,
+      "command-palette:명령어 팔레트 열기": false,
+      "bases:새 베이스 생성하기": false
+    }
+  },
+  "active": "b49ab6a3a8775f76",
+  "lastOpenFiles": [
+    "교육 인터렉션 1/plan/10 확장 아이디어.md",
+    "교육 인터렉션 1/plan/09 학습 원칙과 가드레일.md",
+    "교육 인터렉션 1/plan/08 데이터 구조.md",
+    "교육 인터렉션 1/plan/07 프롬프트 설계.md",
+    "교육 인터렉션 1/plan/06 Theme - 피드백과 리플렉션.md",
+    "교육 인터렉션 1/plan/05 Theme - 발표 리허설.md",
+    "교육 인터렉션 1/plan/04 Theme - 구조화된 슬라이드 생성.md",
+    "교육 인터렉션 1/plan/03 Theme - 개념 이해와 내 말 설명.md",
+    "교육 인터렉션 1/plan/02 Theme - 주제 선택.md",
+    "교육 인터렉션 1/plan/01 MVP 구조.md",
+    "교육 인터렉션 1/plan",
+    "agent.md",
+    "교육 인터렉션 1/교육 인터렉션 1.md",
+    "교육 인터렉션 1/personal/교육 인터렉션 1.md",
+    "교육 인터렉션 1/personal",
+    "교육 인터렉션 1/교육 인터렉션 1.canvas",
+    "교육 인터렉션 1/01 MVP 구조.md",
+    "mockup/styles.css",
+    "mockup/script.js",
+    "mockup/index.html",
+    "mockup",
+    "교육 인터렉션.md",
+    "교육 인터렉션 1/10 확장 아이디어.md",
+    "교육 인터렉션 1/09 학습 원칙과 가드레일.md",
+    "교육 인터렉션 1/08 데이터 구조.md",
+    "교육 인터렉션 1/07 프롬프트 설계.md",
+    "교육 인터렉션 1/06 Theme - 피드백과 리플렉션.md",
+    "교육 인터렉션 1/05 Theme - 발표 리허설.md",
+    "교육 인터렉션 1/04 Theme - 구조화된 슬라이드 생성.md",
+    "교육 인터렉션 1/03 Theme - 개념 이해와 내 말 설명.md",
+    "교육 인터렉션 1/02 Theme - 주제 선택.md"
+  ]
+}

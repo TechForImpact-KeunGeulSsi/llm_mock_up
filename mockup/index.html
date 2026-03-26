@@ -1,0 +1,543 @@
+<!DOCTYPE html>
+<html lang="ko">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>블랙홀 학습 목업</title>
+    <link rel="stylesheet" href="./styles.css" />
+  </head>
+  <body>
+    <div class="space-scene">
+      <div class="space-glow space-glow-left"></div>
+      <div class="space-glow space-glow-right"></div>
+      <div class="space-dust"></div>
+    </div>
+
+    <div class="app-shell">
+      <aside class="journey-panel">
+        <div class="brand-badge">SPACE CLASS</div>
+        <div class="brand-copy">
+          <p class="eyebrow">블랙홀 발표 여행</p>
+          <h1>친구 캐릭터와 5단계로 발표 준비하기</h1>
+          <p>
+            초2 학생이 블랙홀을 자기 말로 설명하고, 리허설까지 마치는
+            태블릿용 목업입니다.
+          </p>
+        </div>
+
+        <div class="mascot-card">
+          <div class="mascot" aria-hidden="true">
+            <span class="mascot-ear mascot-ear-left"></span>
+            <span class="mascot-ear mascot-ear-right"></span>
+            <span class="mascot-face"></span>
+            <span class="mascot-eye mascot-eye-left"></span>
+            <span class="mascot-eye mascot-eye-right"></span>
+            <span class="mascot-mouth"></span>
+            <span class="mascot-star mascot-star-a"></span>
+            <span class="mascot-star mascot-star-b"></span>
+          </div>
+          <div>
+            <p class="eyebrow">AI 친구</p>
+            <h2>코코</h2>
+            <p id="mascot-message">
+              블랙홀을 무섭게 외우는 게 아니라, 네 말로 설명하는 연습을 해보자.
+            </p>
+          </div>
+        </div>
+
+        <section class="progress-card">
+          <div class="progress-head">
+            <span class="eyebrow">오늘의 진행률</span>
+            <strong id="progress-label">1 / 7 화면</strong>
+          </div>
+          <div class="progress-track" aria-hidden="true">
+            <div class="progress-fill" id="progress-fill"></div>
+          </div>
+        </section>
+
+        <section class="path-card">
+          <p class="eyebrow">학습 경로</p>
+          <ol class="stage-path" id="stage-path">
+            <li class="stage-step is-active">
+              <span class="stage-node">1</span>
+              <div>
+                <strong>주제 선택</strong>
+                <p>흥미로운 우주 주제를 골라요.</p>
+              </div>
+            </li>
+            <li class="stage-step">
+              <span class="stage-node">2</span>
+              <div>
+                <strong>개념 이해</strong>
+                <p>쉽게 읽고 내 말로 바꿔요.</p>
+              </div>
+            </li>
+            <li class="stage-step">
+              <span class="stage-node">3</span>
+              <div>
+                <strong>슬라이드 정리</strong>
+                <p>발표 흐름을 5장으로 묶어요.</p>
+              </div>
+            </li>
+            <li class="stage-step">
+              <span class="stage-node">4</span>
+              <div>
+                <strong>리허설</strong>
+                <p>질문을 듣고 다시 설명해요.</p>
+              </div>
+            </li>
+            <li class="stage-step">
+              <span class="stage-node">5</span>
+              <div>
+                <strong>리플렉션</strong>
+                <p>잘한 점과 다음 목표를 정해요.</p>
+              </div>
+            </li>
+          </ol>
+        </section>
+      </aside>
+
+      <main class="screen-panel">
+        <header class="topbar">
+          <div>
+            <p class="eyebrow">태블릿 목업</p>
+            <h2 id="screen-title">1. 주제 선택</h2>
+          </div>
+          <div class="topbar-badges">
+            <span class="score-badge">별 12개</span>
+            <span class="score-badge accent">블랙홀 미션</span>
+          </div>
+        </header>
+
+        <section class="screen-frame">
+          <article class="screen is-visible" data-screen="0" data-stage="1">
+            <div class="screen-header">
+              <div>
+                <p class="eyebrow">1단계</p>
+                <h3>오늘 배울 주제를 골라볼까?</h3>
+                <p>추천 주제는 이미 골라져 있어. 가장 끌리는 질문을 눌러봐.</p>
+              </div>
+              <div class="pill">6개 주제</div>
+            </div>
+
+            <div class="recommend-banner">
+              <div>
+                <p class="eyebrow">오늘의 추천</p>
+                <strong>블랙홀</strong>
+                <p>빛도 빠져나오기 어려운 우주 공간은 왜 생길까?</p>
+              </div>
+              <span class="badge-chip">추천 완료</span>
+            </div>
+
+            <div class="topic-grid">
+              <button class="topic-card is-selected" type="button">
+                <span class="topic-stars">★★★</span>
+                <strong>블랙홀</strong>
+                <p>빛도 빠져나오기 어려운 우주 공간은 왜 생길까?</p>
+              </button>
+              <button class="topic-card is-locked" type="button" disabled>
+                <span class="topic-stars">★★</span>
+                <strong>달의 모양</strong>
+                <p>달은 왜 매일 다른 모양으로 보일까?</p>
+              </button>
+              <button class="topic-card is-locked" type="button" disabled>
+                <span class="topic-stars">★★</span>
+                <strong>소화기관</strong>
+                <p>먹은 음식은 몸속에서 어디로 갈까?</p>
+              </button>
+              <button class="topic-card is-locked" type="button" disabled>
+                <span class="topic-stars">★</span>
+                <strong>무지개</strong>
+                <p>비 온 뒤 하늘에 색깔 다리가 뜨는 이유는?</p>
+              </button>
+              <button class="topic-card is-locked" type="button" disabled>
+                <span class="topic-stars">★★★</span>
+                <strong>화산</strong>
+                <p>땅속 뜨거운 돌은 어떻게 밖으로 나올까?</p>
+              </button>
+              <button class="topic-card is-locked" type="button" disabled>
+                <span class="topic-stars">★★</span>
+                <strong>꿀벌</strong>
+                <p>꿀벌은 어떻게 꽃가루를 옮길까?</p>
+              </button>
+            </div>
+
+            <div class="screen-actions">
+              <button class="secondary-button" type="button">다른 질문 더 보기</button>
+              <button class="primary-button" type="button" data-next>
+                블랙홀로 시작하기
+              </button>
+            </div>
+          </article>
+
+          <article class="screen" data-screen="1" data-stage="2">
+            <div class="screen-header">
+              <div>
+                <p class="eyebrow">2단계</p>
+                <h3>블랙홀을 쉬운 말로 먼저 읽어보자</h3>
+                <p>코코가 어려운 말을 줄여서 정리했어. 다 읽고 나면 네 말로 설명해볼 거야.</p>
+              </div>
+              <div class="pill">읽기 1분</div>
+            </div>
+
+            <div class="concept-layout">
+              <section class="concept-card primary">
+                <p class="eyebrow">한 줄 설명</p>
+                <h4>블랙홀은 너무 무거워서 주변의 빛까지 끌어당기는 우주 공간이야.</h4>
+                <p>
+                  블랙홀은 스스로 빛나지 않아서 깜깜하게 보이지만, 사실은 주변의 별과
+                  먼지까지 아주 세게 끌어당길 만큼 힘이 커.
+                </p>
+              </section>
+
+              <section class="concept-card">
+                <p class="eyebrow">핵심 포인트 3개</p>
+                <ul class="bullet-list">
+                  <li>엄청 무거운 별이 무너지면 블랙홀이 될 수 있어.</li>
+                  <li>가까이 간 물체는 밖으로 나오기 어려워.</li>
+                  <li>우리는 주변에서 휘는 빛과 움직임을 보고 블랙홀을 짐작해.</li>
+                </ul>
+              </section>
+
+              <section class="concept-card">
+                <p class="eyebrow">쉬운 비유</p>
+                <p>
+                  엄청 무거운 볼링공을 고무천 위에 올리면 천이 크게 푹 꺼지지? 블랙홀은
+                  우주에서 그런 깊은 구덩이처럼 주변을 끌어당겨.
+                </p>
+              </section>
+
+              <section class="coach-card">
+                <p class="eyebrow">코코의 팁</p>
+                <h4>그대로 외우지 말고 이렇게 바꿔보자</h4>
+                <p>
+                  “블랙홀은 아주 세게 끌어당기는 우주 구멍 같아.”처럼 네가 친구에게 말하듯
+                  짧게 바꾸면 좋아.
+                </p>
+              </section>
+            </div>
+
+            <div class="screen-actions">
+              <button class="secondary-button" type="button" data-prev>이전</button>
+              <button class="primary-button" type="button" data-next>
+                내 말로 설명하러 가기
+              </button>
+            </div>
+          </article>
+
+          <article class="screen" data-screen="2" data-stage="2">
+            <div class="screen-header">
+              <div>
+                <p class="eyebrow">2단계</p>
+                <h3>이제 네 말로 설명해볼 차례야</h3>
+                <p>정답처럼 쓰지 않아도 괜찮아. 친구에게 설명하듯 한두 문단만 적어봐.</p>
+              </div>
+              <div class="pill">직접 입력</div>
+            </div>
+
+            <div class="draft-layout">
+              <section class="prompt-card">
+                <p class="eyebrow">질문 힌트</p>
+                <ul class="bullet-list">
+                  <li>블랙홀은 무엇을 하는 곳일까?</li>
+                  <li>왜 검게 보일까?</li>
+                  <li>친구가 이해하게 하려면 어떤 비유를 쓸 수 있을까?</li>
+                </ul>
+              </section>
+
+              <section class="draft-card">
+                <label class="draft-label" for="draft-input">내 설명 초안</label>
+                <textarea id="draft-input" rows="8">
+블랙홀은 우주에 있는 엄청 힘이 센 곳이에요. 가까이 가면 빛도 빨려 들어갈 만큼 세게 끌어당겨요. 저는 블랙홀이 아주 깊은 구덩이 같다고 생각해요.</textarea
+                >
+                <div class="draft-footer">
+                  <span class="helper-text">학생 입력이 있어야 다음 단계로 갈 수 있어요.</span>
+                  <button class="secondary-button" id="polish-button" type="button">
+                    내 문장을 더 좋게 다듬기
+                  </button>
+                </div>
+              </section>
+            </div>
+
+            <div class="screen-actions">
+              <button class="secondary-button" type="button" data-prev>이전</button>
+              <button class="primary-button" id="draft-next" type="button" data-next>
+                비교 화면 보기
+              </button>
+            </div>
+          </article>
+
+          <article class="screen" data-screen="3" data-stage="2">
+            <div class="screen-header">
+              <div>
+                <p class="eyebrow">2단계 마무리</p>
+                <h3>원래 문장과 다듬은 문장을 비교해보자</h3>
+                <p>AI가 대신 새로 쓰지 않고, 네 문장을 더 또렷하게 만든 버전이야.</p>
+              </div>
+              <div class="pill">비교하기</div>
+            </div>
+
+            <div class="compare-grid">
+              <section class="compare-card">
+                <p class="eyebrow">내가 쓴 문장</p>
+                <p id="raw-copy">
+                  블랙홀은 우주에 있는 엄청 힘이 센 곳이에요. 가까이 가면 빛도 빨려 들어갈 만큼
+                  세게 끌어당겨요. 저는 블랙홀이 아주 깊은 구덩이 같다고 생각해요.
+                </p>
+              </section>
+
+              <section class="compare-card accent-card">
+                <p class="eyebrow">다듬은 문장</p>
+                <p id="refined-copy">
+                  블랙홀은 우주에서 아주 세게 끌어당기는 곳이에요. 그래서 가까이 간 빛도
+                  빠져나오기 어려워요. 저는 블랙홀이 무엇이든 미끄러져 들어가는 깊은 구덩이
+                  같다고 설명하고 싶어요.
+                </p>
+                <div class="feedback-line">
+                  네가 쓴 “깊은 구덩이” 비유를 살리고, 이해하기 쉬운 말만 남겼어.
+                </div>
+              </section>
+            </div>
+
+            <section class="choice-card">
+              <p class="eyebrow">확인 질문</p>
+              <h4>이 문장이 네 말에 더 가까워?</h4>
+              <div class="choice-actions">
+                <button class="toggle-choice is-active" type="button">응, 이 문장 좋아</button>
+                <button class="toggle-choice" type="button">조금 더 바꿔볼래</button>
+              </div>
+            </section>
+
+            <div class="screen-actions">
+              <button class="secondary-button" type="button" data-prev>이전</button>
+              <button class="primary-button" type="button" data-next>
+                슬라이드 만들기
+              </button>
+            </div>
+          </article>
+
+          <article class="screen" data-screen="4" data-stage="3">
+            <div class="screen-header">
+              <div>
+                <p class="eyebrow">3단계</p>
+                <h3>발표용 슬라이드가 5장으로 정리됐어</h3>
+                <p>예쁜 결과물이 아니라, 네 설명 흐름을 잡아주는 발표 도구야.</p>
+              </div>
+              <div class="pill">5장 고정</div>
+            </div>
+
+            <div class="slides-layout">
+              <aside class="slide-list" id="slide-list">
+                <button class="slide-thumb is-active" type="button" data-slide="0">
+                  <span>1</span>
+                  <div>
+                    <strong>블랙홀 소개</strong>
+                    <p>제목과 발표 시작</p>
+                  </div>
+                </button>
+                <button class="slide-thumb" type="button" data-slide="1">
+                  <span>2</span>
+                  <div>
+                    <strong>어떻게 생길까</strong>
+                    <p>무거운 별의 변화</p>
+                  </div>
+                </button>
+                <button class="slide-thumb" type="button" data-slide="2">
+                  <span>3</span>
+                  <div>
+                    <strong>왜 검게 보일까</strong>
+                    <p>빛도 빠져나오기 어려움</p>
+                  </div>
+                </button>
+                <button class="slide-thumb" type="button" data-slide="3">
+                  <span>4</span>
+                  <div>
+                    <strong>어떻게 알 수 있을까</strong>
+                    <p>주변 움직임을 관찰</p>
+                  </div>
+                </button>
+                <button class="slide-thumb" type="button" data-slide="4">
+                  <span>5</span>
+                  <div>
+                    <strong>친구에게 질문</strong>
+                    <p>대화로 마무리</p>
+                  </div>
+                </button>
+              </aside>
+
+              <section class="slide-preview" id="slide-preview">
+                <div class="slide-visual">
+                  <div class="mini-blackhole"></div>
+                  <div class="orbit-ring"></div>
+                  <div class="orbit-dot orbit-dot-a"></div>
+                  <div class="orbit-dot orbit-dot-b"></div>
+                </div>
+                <div class="slide-copy">
+                  <p class="eyebrow">핵심 문장</p>
+                  <h4 id="slide-title">블랙홀은 우주에서 아주 세게 끌어당기는 곳이야.</h4>
+                  <p id="slide-body">
+                    발표 시작에서는 친구들이 바로 이해할 수 있게 “깊은 우주 구덩이 같은 곳”이라고
+                    말해보자.
+                  </p>
+                  <div class="slide-note">
+                    <strong>발표 메모</strong>
+                    <p id="slide-note">
+                      첫 장은 멋진 말보다 짧은 소개가 중요해. 네 비유를 먼저 말하면 좋아.
+                    </p>
+                  </div>
+                </div>
+              </section>
+            </div>
+
+            <div class="screen-actions">
+              <button class="secondary-button" type="button" data-prev>이전</button>
+              <button class="primary-button" type="button" data-next>
+                리허설 시작하기
+              </button>
+            </div>
+          </article>
+
+          <article class="screen" data-screen="5" data-stage="4">
+            <div class="screen-header">
+              <div>
+                <p class="eyebrow">4단계</p>
+                <h3>코코 앞에서 리허설해보자</h3>
+                <p>음성으로 답해도 되고, 듣는 중 상태를 보면서 차분하게 다시 말해도 괜찮아.</p>
+              </div>
+              <div class="pill">음성 UI 포함</div>
+            </div>
+
+            <div class="rehearsal-layout">
+              <section class="voice-card">
+                <p class="eyebrow">마이크 준비</p>
+                <button class="mic-button" id="mic-button" type="button">
+                  <span class="mic-core"></span>
+                </button>
+                <p class="voice-status" id="voice-status">탭해서 듣기 시작</p>
+                <div class="wave-row" id="wave-row" aria-hidden="true">
+                  <span></span><span></span><span></span><span></span><span></span>
+                </div>
+                <textarea id="answer-input" rows="4">
+블랙홀은 빛도 빠져나오기 어려울 만큼 끌어당겨서 검게 보여요.</textarea
+                >
+                <button class="secondary-button" id="answer-button" type="button">
+                  답변 기록하기
+                </button>
+              </section>
+
+              <section class="question-card">
+                <p class="eyebrow">현재 질문</p>
+                <h4 id="question-title">블랙홀이 왜 까맣게 보여?</h4>
+                <p id="question-hint">
+                  코코 힌트: “빛이 못 나오기 때문이야”를 네 말로 더 천천히 설명해봐.
+                </p>
+
+                <div class="rehearsal-log" id="rehearsal-log">
+                  <div class="log-entry is-ai">
+                    <strong>코코</strong>
+                    <p>블랙홀은 왜 까맣게 보여?</p>
+                  </div>
+                  <div class="log-entry is-student">
+                    <strong>나</strong>
+                    <p>빛도 빠져나오기 어려워서요.</p>
+                  </div>
+                </div>
+              </section>
+            </div>
+
+            <div class="screen-actions">
+              <button class="secondary-button" type="button" data-prev>이전</button>
+              <button class="primary-button" type="button" data-next>
+                피드백 보기
+              </button>
+            </div>
+          </article>
+
+          <article class="screen" data-screen="6" data-stage="5">
+            <div class="screen-header">
+              <div>
+                <p class="eyebrow">5단계</p>
+                <h3>오늘 발표 연습을 돌아보자</h3>
+                <p>잘한 점도 확인하고, 다음에 더 좋아질 한 가지 목표도 정해보자.</p>
+              </div>
+              <div class="pill">리플렉션</div>
+            </div>
+
+            <div class="feedback-layout">
+              <section class="feedback-column">
+                <div class="feedback-card success-card">
+                  <p class="eyebrow">잘한 점 2개</p>
+                  <ul class="bullet-list">
+                    <li>“깊은 구덩이” 비유를 써서 친구가 상상하기 쉬웠어.</li>
+                    <li>짧은 문장으로 말해서 발표 흐름이 또렷했어.</li>
+                  </ul>
+                </div>
+
+                <div class="feedback-card caution-card">
+                  <p class="eyebrow">어려웠던 질문 2개</p>
+                  <ul class="bullet-list">
+                    <li>블랙홀이 왜 검게 보이는지 더 쉽게 풀어 말하는 부분</li>
+                    <li>우리가 블랙홀을 어떻게 알 수 있는지 예시를 드는 부분</li>
+                  </ul>
+                </div>
+              </section>
+
+              <section class="feedback-column">
+                <div class="feedback-card">
+                  <p class="eyebrow">다음에 더 잘하려면</p>
+                  <ul class="bullet-list">
+                    <li>“빛이 못 나온다”를 손전등 비유로 바꿔 설명해보기</li>
+                    <li>블랙홀 주변 별이 빨라지는 모습을 그림으로 같이 보여주기</li>
+                  </ul>
+                </div>
+
+                <div class="feedback-card checklist-card">
+                  <p class="eyebrow">자기 점검 체크리스트</p>
+                  <label><input type="checkbox" checked /> 친구가 이해했을 것 같아요.</label>
+                  <label><input type="checkbox" /> 막힌 부분을 더 쉽게 바꾸고 싶어요.</label>
+                  <label><input type="checkbox" checked /> 다음엔 손전등 비유를 넣어볼래요.</label>
+                </div>
+              </section>
+            </div>
+
+            <div class="completion-panel">
+              <div class="completion-badge">완료 배지 획득</div>
+              <h4>블랙홀 발표 여행 완료</h4>
+              <p>오늘의 다음 목표: “왜 까맣게 보이는지”를 더 쉬운 예시로 설명하기</p>
+            </div>
+
+            <div class="screen-actions">
+              <button class="secondary-button" type="button" data-prev>이전</button>
+              <button class="primary-button" type="button" data-reset>
+                처음부터 다시 보기
+              </button>
+            </div>
+          </article>
+        </section>
+
+        <footer class="screen-footer">
+          <div class="nav-buttons">
+            <button class="icon-button" id="prev-button" type="button" aria-label="이전 화면">
+              ←
+            </button>
+            <button class="icon-button" id="next-button" type="button" aria-label="다음 화면">
+              →
+            </button>
+          </div>
+        </footer>
+      </main>
+    </div>
+
+    <div class="celebration-card" id="celebration-card" aria-hidden="true">
+      <div class="celebration-inner">
+        <span class="celebration-badge" id="celebration-badge">1단계 완료</span>
+        <h3 id="celebration-title">블랙홀 미션 시작!</h3>
+        <p id="celebration-text">
+          첫 주제를 골랐어. 이제 쉬운 설명을 읽고 네 말로 바꿔보자.
+        </p>
+      </div>
+    </div>
+
+    <script src="./script.js"></script>
+  </body>
+</html>
